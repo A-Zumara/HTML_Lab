@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Форма заказа игрушек">
+  <title>Форма заказа</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Игрушки для детей</a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="index.html">Главная</a>
+        <a href="catalog.html">Каталог</a>
+        <a href="price.html">Прайс-лист</a>
+        <a href="order.html" aria-current="page">Заказ</a>
+        <a href="about.html">Об авторе</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <h1 class="section-title">Форма заказа</h1>
+        <div class="card form-card">
+          <p class="note">Демонстрационная форма: данные никуда не отправляются.</p>
+          <form method="post">
+            <label for="name">Введите ваше имя</label>
+            <input id="name" name="t1" type="text" size="50">
+
+            <div class="radio-row">
+              <label><input type="radio" name="r1" value="v1" checked> Учащийся вуза</label>
+              <label><input type="radio" name="r1" value="v2"> Другое</label>
+            </div>
+
+            <label for="message">Введите текст для отправки</label>
+            <textarea id="message" name="form1" rows="10" cols="50"></textarea>
+
+            <div class="actions">
+              <button class="btn" type="submit">Отправить</button>
+              <button class="btn btn-secondary" type="reset">Очистить</button>
+            </div>
+          </form>
+          <p><a href="mailto:super@mail.ru">Написать письмо</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">Учебный мини-сайт. Ахметшина З.А.</div>
+  </footer>
+</body>
+</html>
